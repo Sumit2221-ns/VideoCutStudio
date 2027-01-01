@@ -1,4 +1,5 @@
-
+[tool.vercel]
+entrypoint = "my_package.api:app"
 import streamlit as st
 import ffmpeg
 import plotly.graph_objects as go
